@@ -3,7 +3,7 @@
 現場の「作業進捗」と「使った時間」のズレを信号機（赤・黄・緑）で可視化し、納期遅れを防ぐWebアプリです。
 
 ## 1. 公開デモURL（ブラウザですぐ開けます）
-* **URL**：`https://（ここに発行されたStreamlitのURLを貼り付け）.streamlit.app`
+* **URL**：https://work-management-app-aeqmf2brknv58l6ikzyqjf.streamlit.app/
 * **補足**：パスワード入力やインストールは不要です。画面に **「Yes, get this app back up!」** と出た場合は、クリックすると数十秒で起動します（画面を再読み込みすると初期データに戻ります）。
 
 ---
